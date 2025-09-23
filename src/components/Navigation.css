@@ -9,20 +9,27 @@
   margin-left: 20px;
 }
 
-.nav-menu ul li a {
+.nav-menu ul li a,
+.nav-menu ul li .nav-link {
   text-decoration: none;
   color: #333;
   font-weight: 500;
   font-size: 16px;
   transition: color 0.3s;
   position: relative;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
 }
 
-.nav-menu ul li a:hover {
+.nav-menu ul li a:hover,
+.nav-menu ul li .nav-link:hover {
   color: #4361ee;
 }
 
-.nav-menu ul li a::after {
+.nav-menu ul li a::after,
+.nav-menu ul li .nav-link::after {
   content: '';
   position: absolute;
   width: 0;
@@ -33,6 +40,7 @@
   transition: width 0.3s;
 }
 
-.nav-menu ul li a:hover::after {
+.nav-menu ul li a:hover::after,
+.nav-menu ul li .nav-link:hover::after {
   width: 100%;
 }
