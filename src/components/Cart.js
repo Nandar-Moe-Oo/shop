@@ -13,14 +13,14 @@ const Cart = () => {
         name: "Classic T-Shirt",
         price: 19.99,
         quantity: 2,
-        image: "https://via.placeholder.com/100x100?text=T-Shirt"
+        image: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80"
       },
       {
         id: 3,
         name: "Summer Dress",
         price: 39.99,
         quantity: 1,
-        image: "https://via.placeholder.com/100x100?text=Dress"
+        image: "https://images.unsplash.com/photo-1595769891171-36c4ab8a8a6c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80"
       }
     ];
     setCartItems(sampleCartItems);

@@ -12,42 +12,42 @@ const ProductList = () => {
         id: 1,
         name: "Classic T-Shirt",
         price: 19.99,
-        image: "https://via.placeholder.com/300x400?text=T-Shirt",
+        image: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
         description: "Comfortable cotton t-shirt available in multiple colors."
       },
       {
         id: 2,
         name: "Denim Jeans",
         price: 49.99,
-        image: "https://via.placeholder.com/300x400?text=Jeans",
+        image: "https://images.unsplash.com/photo-1542271021-f7f649a8b597?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
         description: "Stylish denim jeans with a perfect fit."
       },
       {
         id: 3,
         name: "Summer Dress",
         price: 39.99,
-        image: "https://via.placeholder.com/300x400?text=Dress",
+        image: "https://images.unsplash.com/photo-1595769891171-36c4ab8a8a6c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
         description: "Light and breezy summer dress for warm days."
       },
       {
         id: 4,
         name: "Hoodie",
         price: 34.99,
-        image: "https://via.placeholder.com/300x400?text=Hoodie",
+        image: "https://images.unsplash.com/photo-1556821840-3a63f95609a7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
         description: "Warm and cozy hoodie for cold weather."
       },
       {
         id: 5,
         name: "Leather Jacket",
         price: 89.99,
-        image: "https://via.placeholder.com/300x400?text=Jacket",
+        image: "https://images.unsplash.com/photo-1551028719-00167b16eac5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
         description: "Genuine leather jacket with a modern design."
       },
       {
         id: 6,
         name: "Casual Shorts",
         price: 24.99,
-        image: "https://via.placeholder.com/300x400?text=Shorts",
+        image: "https://images.unsplash.com/photo-1594631252845-29fc4cc8cde9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80",
         description: "Comfortable shorts for everyday wear."
       }
     ];
